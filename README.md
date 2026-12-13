@@ -12,3 +12,7 @@ Je ziet een noot op de notenbalk en speelt hem op je eigen instrument. De laptop
 De hulp verschijnt bij een nieuwe noot, na een verkeerde noot, of als je een tijdje niets goed speelt. Ouders kunnen dit regelen onder *Instellingen*.
 
 De microfoon werkt alleen via https, dus open het spel via GitHub Pages, niet als los bestand. De voortgang wordt alleen in de browser van dat apparaat bewaard.
+
+## Bountyland
+
+In de map `bountyland` staat ook de 3D-game Bountyland, met acht games vol missies en eindbazen, Vrij spelen met alle karakters en hun krachten, en de Bounty Winkel. Speel hem op https://sjsvanleeuwen.github.io/bounty-noten/bountyland/ (Engels: https://sjsvanleeuwen.github.io/bounty-noten/bountyland/en/). De geheime code JULIAN speelt alles meteen vrij.
