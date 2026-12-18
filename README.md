@@ -15,7 +15,7 @@ De microfoon werkt alleen via https, dus open het spel via GitHub Pages, niet al
 
 ## Bountyland
 
-In de map `bountyland` staat ook de 3D-game Bountyland, met acht games vol missies en eindbazen, Vrij spelen met alle karakters en hun krachten, en de Bounty Winkel. Speel hem op https://sjsvanleeuwen.github.io/bounty-noten/bountyland/ (Engels: https://sjsvanleeuwen.github.io/bounty-noten/bountyland/en/). De geheime code JULIAN speelt alles meteen vrij.
+In de map `bountyland` staat ook de 3D-game Bountyland, met negen games vol missies en eindbazen, Vrij spelen met alle karakters en hun krachten, en de Bounty Winkel. Speel hem op https://sjsvanleeuwen.github.io/bounty-noten/bountyland/ (Engels: https://sjsvanleeuwen.github.io/bounty-noten/bountyland/en/). De geheime code JULIAN speelt alles meteen vrij.
 
 ## Bounty's Taalavontuur
 
